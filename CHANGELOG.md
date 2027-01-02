@@ -1,5 +1,10 @@
 # Changelog
 
+## [v0.0.5](https://github.com/monitoring-forge/go-haproxy/compare/v0.0.4...v0.0.5) - 2027-01-02
+
+- Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/go-haproxy/pull/34
+- feat: update repository ownership and enhance release process with at… by @kazeburo in https://github.com/monitoring-forge/go-haproxy/pull/36
+
 ## [v0.0.4](https://github.com/kazeburo/go-haproxy/compare/v0.0.3...v0.0.4) - 2027-01-01
 
 - ci: bump Songmu/tagpr from 1.21.0 to 1.21.1 in the dependencies group by @dependabot[bot] in https://github.com/kazeburo/go-haproxy/pull/24
