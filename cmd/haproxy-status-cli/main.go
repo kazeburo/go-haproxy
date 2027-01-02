@@ -10,7 +10,7 @@ import (
 	"time"
 
 	"github.com/jessevdk/go-flags"
-	"github.com/kazeburo/go-haproxy"
+	"github.com/monitoring-forge/go-haproxy"
 )
 
 var version string

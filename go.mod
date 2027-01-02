@@ -1,4 +1,4 @@
-module github.com/kazeburo/go-haproxy
+module github.com/monitoring-forge/go-haproxy
 
 go 1.26.0
 
